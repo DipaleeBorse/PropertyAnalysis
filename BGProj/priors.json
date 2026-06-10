@@ -1,0 +1,28 @@
+{
+  "reference_objects": {
+    "door":              {"height_m": 2.1,  "width_m": 0.9},
+    "window":            {"height_m": 1.2,  "width_m": 1.0},
+    "chair":             {"height_m": 0.9,  "width_m": 0.45},
+    "person":            {"height_m": 1.65, "width_m": 0.45},
+    "shelf":             {"height_m": 1.8,  "width_m": 0.9},
+    "rack":              {"height_m": 1.8,  "width_m": 0.9},
+    "storage rack":      {"height_m": 1.8,  "width_m": 0.9},
+    "fire extinguisher": {"height_m": 0.6,  "width_m": 0.15},
+    "plastic crate":     {"height_m": 0.35, "width_m": 0.5},
+    "cardboard box":     {"height_m": 0.4,  "width_m": 0.4},
+    "refrigerator":      {"height_m": 1.65, "width_m": 0.6},
+    "table":             {"height_m": 0.75, "width_m": 0.9},
+    "ceiling light":     {"height_m": 0.15, "width_m": 0.3}
+  },
+
+  "room_bounds_sqft": {
+    "hall":           { "min": 200,  "max": 5000 },
+    "salon":          { "min": 80,   "max": 400  },
+    "kirana_shop":    { "min": 100,  "max": 500  },
+    "clothing_shop":  { "min": 150,  "max": 2000 },
+    "clinic":         { "min": 100,  "max": 600  },
+    "warehouse":      { "min": 500,  "max": 20000},
+    "restaurant":     { "min": 200,  "max": 3000 },
+    "residential":    { "min": 80,   "max": 2000 }
+  }
+}
